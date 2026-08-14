@@ -7,8 +7,32 @@ import {
 } from "react-icons/fa";
 
 const projects = [
-  {
+
+{
     id: "01",
+    title: "Workpilot",
+    description:
+      "WorkPilot is a full-stack enterprise workforce and project management platform designed to streamline business operations. It features employee management, task and project tracking, attendance, role-based access control, notifications, dashboard analytics, secure authentication, and real-time collaboration through a modern, responsive interface built with React.js, Node.js, Express.js, and MySQL.",
+    tech: [
+      "React",
+      "Node.js",
+      "Express",
+      "Swagger",
+      "Redux ToolKit",
+      "MySQL",
+      "Socket.io",
+      "JWT",
+      "Cloudinary",
+      "Tailwind CSS",
+    ],
+    github: "https://github.com/Rushikeshgunde/workpilot",
+    live: "https://workpilot-seven.vercel.app/",
+  },
+
+
+
+  {
+    id: "02",
     title: "Invoice-Flow",
     description:
       "InvoiceFlow SaaS is a full-stack invoice and business management application built with the MERN stack. It enables businesses to manage customers, products, invoices, payments, expenses, reports, and company settings. The platform includes professional invoice generation (PDF/Print), dashboard analytics, payment tracking, authentication, and responsive UI for efficient business operations.",
@@ -26,7 +50,7 @@ const projects = [
   },
 
   {
-    id: "02",
+    id: "03",
     title: "json-formatter-validator",
     description:
       "JSON Formatter & Validator is a lightweight web application that formats, beautifies, validates, and minifies JSON data in real time. It provides instant syntax error detection, clean indentation, copy/download functionality, and a responsive user interface, making it a useful tool for developers working with APIs and JSON files.",
@@ -41,7 +65,7 @@ const projects = [
   },
 
   {
-    id: "03",
+    id: "04",
     title: "E-commerce",
     description:
       "E-Commerce Platform is a full-stack web application that enables users to browse products, manage shopping carts, place orders, and securely authenticate. It includes product management, category filtering, order tracking, responsive design, and an intuitive user experience for seamless online shopping.",
@@ -57,26 +81,7 @@ const projects = [
     live: "#",
   },
 
-  {
-    id: "04",
-    title: "Workpilot",
-    description:
-      "WorkPilot is a full-stack enterprise workforce and project management platform designed to streamline business operations. It features employee management, task and project tracking, attendance, role-based access control, notifications, dashboard analytics, secure authentication, and real-time collaboration through a modern, responsive interface built with React.js, Node.js, Express.js, and MySQL.",
-    tech: [
-      "React",
-      "Node.js",
-      "Express",
-      "Swagger",
-      "Redux ToolKit",
-      "MySQL",
-      "Socket.io",
-      "JWT",
-      "Cloudinary",
-      "Tailwind CSS",
-    ],
-    github: "https://github.com/Rushikeshgunde/workpilot",
-    live: "#",
-  },
+  
 ];
 
 export default function Projects() {

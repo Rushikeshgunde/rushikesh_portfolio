@@ -86,12 +86,12 @@ export default function Hero() {
           </a>
         </div>
         <div>
-          <a href="#">
+          <a href="https://www.linkedin.com/in/rushikeshgunde29">
             <FaLinkedin />
           </a>
         </div>
         <div>
-          <a href="#">
+          <a href="rushikesh_insights">
            <FaInstagram />
           </a>
         </div>
